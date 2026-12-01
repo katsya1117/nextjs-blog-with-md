@@ -121,10 +121,10 @@ function withOptimizedImages(post: Blog): Blog {
 
   const heroOptimizedUrl = hero
     ? buildMicroCmsImageUrl(hero.url, { width: 1920, quality: 85 })
-    : undefined;
+    : null;
   const cardOptimizedUrl = card
     ? buildMicroCmsImageUrl(card.url, { width: 1200, quality: 82 })
-    : undefined;
+    : null;
 
   return {
     ...post,

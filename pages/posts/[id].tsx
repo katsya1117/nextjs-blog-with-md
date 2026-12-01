@@ -72,7 +72,7 @@ export async function getStaticProps({ params }: Params) {
   const heroImage = post.thumbnail;
   const heroOptimizedUrl = heroImage
     ? buildMicroCmsImageUrl(heroImage.url, { width: 1920, quality: 85 })
-    : undefined;
+    : null;
 
   // Markdown to HTML
   const processedContent = await remark()

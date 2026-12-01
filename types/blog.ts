@@ -12,6 +12,6 @@ export type Blog = {
     height: number;
     width: number;
   };
-  heroOptimizedUrl?: string;
-  cardOptimizedUrl?: string;
+  heroOptimizedUrl?: string | null;
+  cardOptimizedUrl?: string | null;
 };
